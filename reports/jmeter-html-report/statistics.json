@@ -1,0 +1,34 @@
+{
+  "Juice Shop GET Request" : {
+    "transaction" : "Juice Shop GET Request",
+    "sampleCount" : 1471,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 11.638341264445957,
+    "medianResTime" : 4.0,
+    "minResTime" : 2.0,
+    "maxResTime" : 761.0,
+    "pct1ResTime" : 10.0,
+    "pct2ResTime" : 19.0,
+    "pct3ResTime" : 223.99999999999932,
+    "throughput" : 16.67951741654572,
+    "receivedKBytesPerSec" : 170.29722127928272,
+    "sentKBytesPerSec" : 1.824322217434688
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 1471,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 11.638341264445957,
+    "medianResTime" : 4.0,
+    "minResTime" : 2.0,
+    "maxResTime" : 761.0,
+    "pct1ResTime" : 10.0,
+    "pct2ResTime" : 19.0,
+    "pct3ResTime" : 223.99999999999932,
+    "throughput" : 16.67951741654572,
+    "receivedKBytesPerSec" : 170.29722127928272,
+    "sentKBytesPerSec" : 1.824322217434688
+  }
+}
