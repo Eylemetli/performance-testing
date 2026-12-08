@@ -1,0 +1,16 @@
+# Screenshots
+screenshots/
+
+# Dependencies
+node_modules/
+
+# Sensitive information
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log
